@@ -1,0 +1,33 @@
+name: BLAZEWANDS
+version: 1.0.0
+main: com.ayush.blazewands.BLAZEWANDS
+api-version: "26.1.2"
+author: Ayush
+softdepend: [Vault, Essentials]
+
+commands:
+  blazewands:
+    description: Reload BLAZEWANDS configuration (OP only)
+    aliases: [bw]
+  rtp:
+    description: Random teleport within configured distance
+  sellwand:
+    description: Give sellwands to players
+
+permissions:
+  blazewands.reload:
+    description: Reload BLAZEWANDS (OP only)
+    default: op
+  blazewands.rtp.use:
+    description: Use /rtp command
+    default: false
+  blazewands.sellwand.give:
+    description: Use /sellwand give command
+    default: op
+  blazewands.sellwand.use.normal:
+    description: Use normal sellwand
+    default: false
+  blazewands.sellwand.use.v2:
+    description: Use sellwand 2.0
+    default: false
+    
